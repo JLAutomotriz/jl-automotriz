@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#07070a" />
+    <title>JL Automotriz (By Bowser) | Taller automotriz y performance</title>
+    <meta
+      name="description"
+      content="JL Automotriz By Bowser: más de 30 años de experiencia en mecánica, frenos, suspensión, escapes y autos modificados. Agenda por WhatsApp."
+    />
+    <meta property="og:title" content="JL Automotriz · By Bowser" />
+    <meta property="og:description" content="Más de 30 años de experiencia. Agenda tu servicio por WhatsApp." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="img/logo.png" />
+    <link rel="icon" type="image/png" href="img/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="intro-open">
+    <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+    <!-- ============ INTRO / ARRANQUE ============ -->
+    <div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+      <div class="intro-inner">
+        <img class="intro-logo" src="img/escudo-dorado-sin-fondo.png" alt="" width="90" height="88" />
+        <div class="intro-brand" id="introTitle">JL <span>AUTOMOTRIZ</span></div>
+        <div class="intro-sub">BY BOWSER · +30 AÑOS DE EXPERIENCIA</div>
+        <div class="gauge">
+          <div class="shift-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <svg id="gaugeSvg" viewBox="0 0 400 300" role="img" aria-label="Tacómetro animado de 0 a 8000 RPM"></svg>
+          <div class="rpm-readout"><b id="rpmValue">0000</b> RPM <span>/</span> <em id="rpmState">READY</em></div>
+        </div>
+        <div class="intro-status" id="introStatus" aria-live="polite">SYSTEM STANDBY</div>
+        <div class="intro-buttons">
+          <button class="btn" id="startBtn">▶ START ENGINE</button>
+          <button class="intro-skip" id="skipBtn">ENTRAR</button>
+        </div>
+        <div class="intro-sound">SONIDO <button class="sound-btn" data-sound aria-pressed="false">OFF</button></div>
+      </div>
+    </div>
+
+    <!-- ============ HEADER (RF-01) ============ -->
+    <header id="siteHeader">
+      <div class="wrap nav">
+        <a class="brand" href="#inicio" aria-label="JL Automotriz By Bowser, inicio">
+          <img src="img/escudo-dorado-sin-fondo.png" alt="Logo JL Automotriz" width="64" height="62" />
+          <span class="brand-text">JL <b>AUTOMOTRIZ</b><small>BY BOWSER</small></span>
+        </a>
+        <nav class="navlinks" id="navlinks" aria-label="Principal">
+          <a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#ubicacion">Horario y ubicación</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="icon-btn" data-tel href="#ubicacion" aria-label="Llamar al taller"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"
+              /></svg
+          ></a>
+          <button class="btn btn-sm" data-open-form>AGENDAR</button>
+          <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navlinks">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="inicio">
+        <div class="hero-art" aria-hidden="true"></div>
+        <div class="wrap">
+          <div class="hero-content">
+            <div class="hero-kicker">TALLER AUTOMOTRIZ · PERFORMANCE · RACING</div>
+            <h1>TU MÁQUINA<span>EN MANOS</span><em>EXPERTAS.</em></h1>
+            <p class="hero-copy">
+              Más de <b data-exp>30</b> años reparando, preparando y modificando autos. Cuéntanos qué necesita el tuyo y te atendemos por WhatsApp.
+            </p>
+            <div class="hero-buttons">
+              <button class="btn" data-open-form>AGENDAR POR WHATSAPP ↗</button>
+              <a class="btn outline" data-tel href="#ubicacion">LLAMAR</a>
+            </div>
+            <div class="open-pill" data-open-status><i></i><span>Horario</span></div>
+          </div>
+        </div>
+        <div class="hero-badge" aria-hidden="true">
+          <b>+<span data-exp>30</span></b
+          ><small>AÑOS DE<br />EXPERIENCIA</small>
+        </div>
+      </section>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>+30 AÑOS DE EXPERIENCIA ✦ JL AUTOMOTRIZ ✦ BY BOWSER ✦ MECÁNICA · PERFORMANCE · RACING ✦&nbsp;</span
+          ><span>+30 AÑOS DE EXPERIENCIA ✦ JL AUTOMOTRIZ ✦ BY BOWSER ✦ MECÁNICA · PERFORMANCE · RACING ✦&nbsp;</span>
+        </div>
+      </div>
+
+      <!-- ============ NOSOTROS (RF-06) ============ -->
+      <section class="section" id="nosotros">
+        <div class="wrap">
+          <div class="about reveal">
+            <div class="about-img" role="img" aria-label="Auto modificado por el taller"></div>
+            <div class="about-copy">
+              <div class="eyebrow">01 / QUIÉNES SOMOS</div>
+              <h2>MÁS DE <span data-exp-text>30 AÑOS</span> EN EL TALLER.</h2>
+              <p>
+                En <b>JL Automotriz</b> llevamos más de tres décadas cuidando autos de diario y preparando máquinas para la calle y la pista. Trabajamos con
+                diagnóstico primero, piezas de calidad y la experiencia que solo dan los años.
+              </p>
+              <ul class="about-stats">
+                <li>
+                  <b>+<span data-exp>30</span></b
+                  ><span>Años de experiencia</span>
+                </li>
+                <li><b>L–S</b><span>Atención de lunes a sábado</span></li>
+                <li><b>1:1</b><span>Trato directo con el especialista</span></li>
+              </ul>
+              <p class="about-spec"><span>Especialidad</span><b data-especialidad></b></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SERVICIOS (RF-10) ============ -->
+      <section class="section services-sec" id="servicios">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <div class="eyebrow">02 / SERVICIOS</div>
+              <h2>LO QUE <span>HACEMOS.</span></h2>
+            </div>
+            <p>Agenda tu diagnóstico por WhatsApp y te decimos qué necesita tu auto y cuánto cuesta.</p>
+          </div>
+          <div class="services" id="servicesGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ PROYECTOS (RF-11) ============ -->
+      <section class="section" id="proyectos">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <div class="eyebrow">03 / CASOS DE ÉXITO</div>
+              <h2>CARRERAS Y <span>PROYECTOS.</span></h2>
+            </div>
+            <div class="car-ctrl">
+              <button class="car-btn" id="carPrev" aria-label="Proyecto anterior">←</button
+              ><button class="car-btn" id="carNext" aria-label="Proyecto siguiente">→</button>
+            </div>
+          </div>
+          <div class="carousel reveal" id="carousel" tabindex="0" aria-roledescription="carrusel" aria-label="Proyectos del taller"></div>
+          <div class="car-dots" id="carDots" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- ============ CÓMO TRABAJAMOS ============ -->
+      <section class="section stages-sec" id="como-trabajamos">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <div class="eyebrow">04 / PROCESO</div>
+              <h2>CÓMO <span>TRABAJAMOS.</span></h2>
+            </div>
+            <p>Así atendemos tu auto, paso a paso y sin sorpresas.</p>
+          </div>
+          <div class="stages">
+            <article class="stage reveal" style="--accent: var(--blue)">
+              <div class="stage-top"><span class="stage-n">PASO 1</span><span class="stage-pill">REVISIÓN</span></div>
+              <h3>Diagnóstico primero</h3>
+              <ul>
+                <li>Revisamos tu auto antes de tocar nada</li>
+                <li>Escaneo por computadora</li>
+                <li>Te explicamos qué encontramos</li>
+              </ul>
+              <div class="meter"><i style="--w: 33%"></i></div>
+            </article>
+            <article class="stage reveal" style="--accent: var(--green)">
+              <div class="stage-top"><span class="stage-n">PASO 2</span><span class="stage-pill">ACUERDO</span></div>
+              <h3>Cotización clara</h3>
+              <ul>
+                <li>Te decimos qué necesita y cuánto cuesta</li>
+                <li>Tú decides qué se hace y qué no</li>
+                <li>No trabajamos nada sin tu autorización</li>
+              </ul>
+              <div class="meter"><i style="--w: 66%"></i></div>
+            </article>
+            <article class="stage reveal" style="--accent: var(--red)">
+              <div class="stage-top"><span class="stage-n">PASO 3</span><span class="stage-pill">ENTREGA</span></div>
+              <h3>Trabajo bien hecho</h3>
+              <ul>
+                <li>Piezas de calidad y mano de obra de experiencia</li>
+                <li>Probamos el auto antes de entregarlo</li>
+                <li>Te explicamos lo que se hizo</li>
+              </ul>
+              <div class="meter"><i style="--w: 100%"></i></div>
+            </article>
+          </div>
+          <p class="stages-note reveal">
+            <b>Trato directo con el mecánico.</b> Nada de intermediarios: hablas con quien trabaja en tu auto y te mantenemos al tanto por WhatsApp.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ UBICACIÓN Y HORARIO (RF-02 · RF-03 · RF-04 · RF-05) ============ -->
+      <section class="section location" id="ubicacion">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <div class="eyebrow">05 / VISÍTANOS</div>
+              <h2>HORARIO Y <span>UBICACIÓN.</span></h2>
+            </div>
+          </div>
+          <div class="loc-grid">
+            <div class="map reveal" id="mapBox"></div>
+            <div class="loc-card reveal">
+              <div class="open-pill" data-open-status><i></i><span>Horario</span></div>
+              <h3>Dirección</h3>
+              <p class="loc-address" data-direccion></p>
+              <a class="btn" id="routeBtn" href="#ubicacion" target="_blank" rel="noopener">CÓMO LLEGAR ↗</a>
+              <h3>Horario</h3>
+              <table class="hours" data-hours></table>
+              <h3>Contacto</h3>
+              <ul class="contact-list">
+                <li><span>Teléfono</span><a data-tel data-tel-text href="#ubicacion">Por confirmar</a></li>
+                <li><span>WhatsApp</span><button class="link" data-open-form>Escríbenos ↗</button></li>
+                <!-- <li><span>Correo</span><a data-mail href="#ubicacion"></a></li> -->
+              </ul>
+              <div class="socials" data-socials></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <img src="img/escudo-dorado-sin-fondo.png" alt="" width="56" height="52" />
+          <div>
+            <div class="footer-logo">JL <span>AUTOMOTRIZ</span></div>
+            <small>BY BOWSER · +<span data-exp>30</span> AÑOS</small>
+          </div>
+        </div>
+        <div>
+          <h4>Horario</h4>
+          <div data-hours-short></div>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <a data-tel data-tel-text href="#ubicacion">Teléfono por confirmar</a><br /><a data-mail href="#ubicacion"></a>
+          <div class="socials" data-socials></div>
+        </div>
+        <div class="footer-legal">
+          <button class="link" data-open-privacy>Aviso de privacidad</button><span>© <span id="year">2026</span> JL Automotriz</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============ BOTÓN FLOTANTE (RF-07) ============ -->
+    <button class="wa-float" data-open-form aria-label="Agendar por WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path
+          id="waIcon"
+          fill="currentColor"
+          d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5l-.7-.4z"
+        /></svg
+      ><span>AGENDAR</span>
+    </button>
+
+    <!-- ============ BARRA INFERIOR EN CELULAR ============ -->
+    <nav class="m-bar" aria-label="Acciones rápidas">
+      <a class="m-call" data-tel href="#ubicacion"
+        ><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" /></svg>LLAMAR</a
+      ><button class="m-wa" data-open-form
+        ><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#waIcon" /></svg>AGENDAR POR WHATSAPP</button
+      >
+    </nav>
+
+    <!-- ============ FORMULARIO WHATSAPP (RF-08 · RF-09) ============ -->
+    <dialog class="modal" id="formModal" aria-labelledby="formTitle">
+      <form class="wa-form" id="waForm" novalidate>
+        <button type="button" class="modal-x" data-close aria-label="Cerrar">✕</button>
+        <div class="eyebrow">AGENDA POR WHATSAPP</div>
+        <h2 id="formTitle">CUÉNTANOS DE <span>TU AUTO.</span></h2>
+        <p class="form-service" id="formService" hidden></p>
+        <label>Tu nombre *<input name="nombre" required autocomplete="name" autocapitalize="words" enterkeyhint="next" maxlength="60" placeholder="Ej. Juan Pérez" /></label>
+        <div class="row2">
+          <label>Marca *<input name="marca" required autocapitalize="words" enterkeyhint="next" maxlength="40" placeholder="Ej. Nissan" list="marcas" /></label>
+          <label>Modelo *<input name="modelo" required autocapitalize="words" enterkeyhint="next" maxlength="40" placeholder="Ej. Tsuru 2015" /></label>
+        </div>
+        <datalist id="marcas">
+          <option>Chevrolet</option>
+          <option>Nissan</option>
+          <option>Volkswagen</option>
+          <option>Ford</option>
+          <option>Toyota</option>
+          <option>Honda</option>
+          <option>Mazda</option>
+          <option>Dodge</option>
+          <option>Kia</option>
+          <option>Hyundai</option>
+          <option>BMW</option>
+          <option>Mercedes-Benz</option>
+          <option>Audi</option>
+          <option>Seat</option>
+          <option>Renault</option>
+          <option>Mitsubishi</option>
+          <option>Suzuki</option>
+          <option>Jeep</option>
+        </datalist>
+        <label
+          >¿Qué le pasa o qué servicio necesitas? <small>(opcional)</small
+          ><textarea name="detalle" rows="3" maxlength="500" placeholder="Ej. Rechinan los frenos al frenar..."></textarea>
+        </label>
+        <p class="form-msg" id="formMsg" role="alert"></p>
+        <button class="btn btn-block" type="submit">ENVIAR POR WHATSAPP ↗</button>
+        <p class="form-note">
+          Tus datos solo se usan para armar el mensaje de WhatsApp; no se guardan en ningún servidor.
+          <button type="button" class="link" data-open-privacy>Aviso de privacidad</button>
+        </p>
+      </form>
+    </dialog>
+
+    <!-- ============ AVISO DE PRIVACIDAD (RNF-09) ============ -->
+    <dialog class="modal" id="privacyModal" aria-labelledby="privTitle">
+      <div class="privacy">
+        <button type="button" class="modal-x" data-close aria-label="Cerrar">✕</button>
+        <div class="eyebrow">AVISO DE PRIVACIDAD SIMPLIFICADO</div>
+        <h2 id="privTitle">TUS DATOS <span>SEGUROS.</span></h2>
+        <p><b>JL Automotriz (By Bowser)</b> es responsable del uso de los datos que nos compartes.</p>
+        <p><b>Qué datos pedimos:</b> nombre, marca y modelo de tu vehículo y, si quieres, la descripción de la falla o servicio.</p>
+        <p><b>Para qué los usamos:</b> únicamente para atender tu solicitud, darte un presupuesto y agendar tu cita.</p>
+        <p>
+          <b>Cómo se manejan:</b> este sitio no guarda tus datos. El formulario solo arma un mensaje que tú decides enviar por WhatsApp. No vendemos ni
+          compartimos tu información con terceros.
+        </p>
+        <p><b>Tus derechos:</b> puedes pedir el acceso, corrección o eliminación de tus datos escribiendo a <a data-mail href="#"></a>.</p>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

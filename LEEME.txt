@@ -1,0 +1,8 @@
+JL AUTOMOTRIZ - CÓMO USAR ESTA CARPETA
+
+1. Para ver el sitio: abre index.html (doble clic).
+2. Para cambiar textos, teléfono, horario, servicios o proyectos: edita SOLO config.js.
+3. No reemplaces index.html con "jl-automotriz-completo.html".
+   Ese archivo es una copia de todo en un solo archivo, solo para ENVIAR.
+   Si cambias algo en esta carpeta, pide que te generen el "completo" otra vez.
+4. Fotos nuevas: ponlas en la carpeta img/ y escribe su nombre en config.js.
