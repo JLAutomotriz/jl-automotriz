@@ -65,7 +65,7 @@ const NEGOCIO = {
     { titulo: 'INTAKE DE CARBONO',      etiqueta: 'PERFORMANCE', desc: 'Admisión en fibra de carbono para tu motor.', img: 'img/motor_estilo_v2.jpeg' },
     { titulo: 'CUBIERTA DE CARBONO',   etiqueta: 'FIBRA DE CARBONO',     desc: 'Piezas de motor en fibra de carbono real: menos peso y look de carreras.', img: 'img/carbono_premium.jpg' },
     { titulo: 'LEON FR INSTALACION DE INTAKE',            etiqueta: 'Performance',  desc: 'Admisión de alto flujo con filtro cónico y válvula de alivio. Más respuesta del turbo y ese sonido que se siente.', video: 'img/video_solo_musica.mp4', img: 'img/seat-portada.jpg' },
-    { titulo: 'STAGE 2 DE AUDI (EN TAKE CARBONO)', etiqueta: 'Interiores',        desc: 'Volante en fibra de carbono y piel con paletas de cambio extendidas. Mejor agarre y look de carreras.', img: 'img/audi_premium_HD.jpg' },
+    { titulo: 'STAGE 2 DE AUDI (INTAKE CARBONO)', etiqueta: 'Interiores',        desc: 'Volante en fibra de carbono y piel con paletas de cambio extendidas. Mejor agarre y look de carreras.', img: 'img/audi_premium_HD.jpg' },
     { titulo: 'ISISA 2026 ZACATENCO',            etiqueta: 'CAR MEET',  desc: 'Lo mejor de la reunión: GTIs preparados, rines, suspensión y motores a la vista.', video: 'img/isisa.mp4', img: 'img/meet-portada.jpg' },
     { titulo: 'PREPARANDO PARA FORJADO DE MOTOR (CIGUEÑAL)',      etiqueta: 'MOTOR', desc: 'Armado de motor con cigüeñal balanceado y rectificado. Menos vibración, más vida y más revoluciones.', img: 'img/ciguenal_estudio.jpg' },
     { titulo: 'ACCESORIOS PERMORMANCE',      etiqueta: 'ACCESORIOS', desc: 'Dale un nuevo nivel de rendimiento y personalidad a tu vehículo con este conjunto de componentes de admisión deportiva.', img: 'img/kit.jpeg' },
