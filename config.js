@@ -64,10 +64,15 @@ const NEGOCIO = {
     // Para YouTube:          { titulo: '...', etiqueta: '...', desc: '...', youtube: 'CODIGO_DEL_VIDEO' }
     { titulo: 'INTAKE DE CARBONO',      etiqueta: 'PERFORMANCE', desc: 'Admisión en fibra de carbono para tu motor.', img: 'img/motor_estilo_v2.jpeg' },
     { titulo: 'CUBIERTA DE CARBONO',   etiqueta: 'FIBRA DE CARBONO',     desc: 'Piezas de motor en fibra de carbono real: menos peso y look de carreras.', img: 'img/carbono_premium.jpg' },
-    { titulo: 'SEAT admisión + blow off',            etiqueta: 'Performance',  desc: 'Admisión de alto flujo con filtro cónico y válvula de alivio. Más respuesta del turbo y ese sonido que se siente.', video: 'img/video_solo_musica.mp4', img: 'img/seat-portada.jpg' },
-    { titulo: 'Volante Audi en carbono', etiqueta: 'Interiores',        desc: 'Volante en fibra de carbono y piel con paletas de cambio extendidas. Mejor agarre y look de carreras.', img: 'img/audi_premium_HD.jpg' },
-    { titulo: 'Meet de Golf GTI',            etiqueta: 'CAR MEET',  desc: 'Lo mejor de la reunión: GTIs preparados, rines, suspensión y motores a la vista.', video: 'img/mejores_partes_meet.mp4', img: 'img/meet-portada.jpg' },
-    { titulo: 'Cigüeñal balanceado',      etiqueta: 'MOTOR', desc: 'Armado de motor con cigüeñal balanceado y rectificado. Menos vibración, más vida y más revoluciones.', img: 'img/ciguenal_estudio.jpg' },
+    { titulo: 'LEON FR INSTALACION DE INTAKE',            etiqueta: 'Performance',  desc: 'Admisión de alto flujo con filtro cónico y válvula de alivio. Más respuesta del turbo y ese sonido que se siente.', video: 'img/video_solo_musica.mp4', img: 'img/seat-portada.jpg' },
+    { titulo: 'STAGE 2 DE AUDI (INTAKE CARBONO)', etiqueta: 'Interiores',        desc: 'Volante en fibra de carbono y piel con paletas de cambio extendidas. Mejor agarre y look de carreras.', img: 'img/audi_premium_HD.jpg' },
+    { titulo: 'ISISA 2026 ZACATENCO',            etiqueta: 'CAR MEET',  desc: 'Lo mejor de la reunión: GTIs preparados, rines, suspensión y motores a la vista.', video: 'img/isisa.mp4', img: 'img/meet-portada.jpg' },
+    { titulo: 'PREPARANDO PARA FORJADO DE MOTOR (CIGUEÑAL)',      etiqueta: 'MOTOR', desc: 'Armado de motor con cigüeñal balanceado y rectificado. Menos vibración, más vida y más revoluciones.', img: 'img/ciguenal_estudio.jpg' },
+    { titulo: 'ACCESORIOS PERFORMANCE',      etiqueta: 'ACCESORIOS', desc: 'Dale un nuevo nivel de rendimiento y personalidad a tu vehículo con este conjunto de componentes de admisión deportiva.', img: 'img/kit.jpeg' },
+    { titulo: 'LUBRICANTES Y ADITIVOS',      etiqueta: 'MANTENIMIENTO', desc: 'Todo lo que tu auto necesita para su mantenimiento en un solo lugar.', img: 'img/lubri.jpeg' },
+    { titulo: 'SUSPENSION DEPORTIVA',      etiqueta: 'PERFORMANCE', desc: 'Kit de suspensión delantera y trasera, con resortes de alto desempeño y amortiguadores regulables en altura.', img: 'img/amor.jpeg' },
+    { titulo: 'TURBOCARGADOR',      etiqueta: 'PERFORMANCE', desc: 'Turbocargadores de alto rendimiento con cuerpo de aluminio y rueda compresora maquinada, diseñados para darle más potencia y respuesta a tu motor.', img: 'img/TU.jpeg' },
+
 
 
   ],
