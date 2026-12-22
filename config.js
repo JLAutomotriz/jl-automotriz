@@ -48,7 +48,7 @@ const NEGOCIO = {
   // img es opcional; si no hay foto se muestra un fondo con estilo.
   // agendar: true -> muestra el botón AGENDAR en ese servicio.
   servicios: [
-    { nombre: 'Diagnóstico por computadora', desc: 'Escaneo, lectura de fallas y revisión general antes de cualquier trabajo.', img: 'img/diag.jpeg', agendar: true },
+    { nombre: 'Diagnóstico por computadora', desc: 'Escaneo, lectura de fallas y revisión general antes de cualquier trabajo.', img: 'img/diag.jpeg' },
     { nombre: 'Afinación y mantenimiento', desc: 'Bujías, filtros, aceite y puesta a punto para que tu motor rinda.', img: 'img/afina.jpeg' },
     { nombre: 'Frenos', desc: 'Balatas, discos, calipers y líquido. Kits de alto desempeño.', img: 'img/frenos.jpeg' },
     { nombre: 'Suspensión deportiva', desc: 'Amortiguadores, resortes, coilovers y alineación.', img: 'img/sus.jpeg' },
