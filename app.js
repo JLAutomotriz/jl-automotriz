@@ -184,7 +184,7 @@ function renderProyectos() {
     .map((p, i) => {
       let media;
       if (p.video) {
-        media = `<video src="${esc(p.video)}" poster="${esc(p.img || '')}" loop playsinline preload="metadata"></video><button type="button" class="vid-play" aria-label="Reproducir video: ${esc(p.titulo)}"><span class="yt-icon" aria-hidden="true">▶</span></button><span class="vid-badge">● VIDEO</span>`;
+        media = `<video src="${esc(p.video)}" poster="${esc(p.img || '')}" playsinline preload="metadata"></video><button type="button" class="vid-play" aria-label="Reproducir video: ${esc(p.titulo)}"><span class="yt-icon" aria-hidden="true">▶</span></button><span class="vid-badge">● VIDEO</span>`;
       } else if (p.youtube) {
         media = `<button type="button" class="yt-play" data-yt="${esc(p.youtube)}" aria-label="Reproducir video: ${esc(p.titulo)}"><img src="https://i.ytimg.com/vi/${esc(p.youtube)}/hqdefault.jpg" alt="" loading="lazy"><span class="yt-icon" aria-hidden="true">▶</span></button>`;
       } else {
@@ -218,6 +218,28 @@ function renderProyectos() {
   $$('video', car).forEach((v) => {
     v.addEventListener('play', () => v.closest('.slide').classList.add('playing'));
     v.addEventListener('pause', () => v.closest('.slide').classList.remove('playing'));
+    // Al terminar: no se repite, vuelve a la portada con el botón de play
+    v.addEventListener('ended', () => {
+      v.closest('.slide').classList.remove('playing');
+      v.controls = false;
+      v.load();
+    });
+  });
+  // Fotos: al tocarlas se abren en grande (con marco neón rojo)
+  const lb = $('#lightbox'),
+    lbImg = $('#lbImg'),
+    lbCap = $('#lbCap');
+  car.addEventListener('click', (e) => {
+    const img = e.target.closest('.slide > img');
+    if (!img) return;
+    lbImg.src = img.src;
+    lbImg.alt = img.alt;
+    lbCap.textContent = img.alt;
+    openModal(lb);
+  });
+  lb.addEventListener('click', () => closeModal(lb));
+  lb.addEventListener('close', () => {
+    if (!$$('dialog[open]').length) document.body.classList.remove('modal-open');
   });
   dots.innerHTML = N.proyectos.map(() => '<i></i>').join('');
   const slides = $$('.slide', car);
